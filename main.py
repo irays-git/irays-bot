@@ -31,7 +31,7 @@ def webhook():
                         print(f"📩 Message reçu de {sender_id} : {message_text}")
                         
                         # Appel du bot pour répondre
-                        messenger_bot.process_message(sender_id, message_text)
+                        messenger_bot.send_message(sender_id, "Bonjour ! Je traite votre message...")
             
             return "EVENT_RECEIVED", 200
     return "Non trouvé", 404
